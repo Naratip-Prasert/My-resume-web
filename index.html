@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naratip Prasert, Computer Engineering student</title>
+<meta name="description" content="Portfolio of Naratip Prasert, Computer Engineering student at Chulalongkorn University.">
+<meta name="theme-color" content="#1D1426">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=IBM+Plex+Sans+Thai:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#1D1426}
+a{color:#FFB02E}a:hover{color:#FFC766}
+h1,h2,h3{font-family:'Bricolage Grotesque','Arial Narrow',Arial,sans-serif;text-wrap:balance}
+p{text-wrap:pretty}
+section{scroll-margin-top:72px}
+a:focus-visible,button:focus-visible{outline:3px solid #EFE8F5;outline-offset:4px;border-radius:2px}
+.nav a{color:#EFE8F5;text-decoration:none;text-underline-offset:8px;text-decoration-thickness:2px}
+.nav a:hover{text-decoration:underline}
+.nav a[aria-current]{color:#FFB02E;text-decoration:underline}
+.card{cursor:pointer}
+.card button:focus-visible{outline:none}
+.card:has(button:focus-visible){outline:3px solid #EFE8F5;outline-offset:12px}
+.card:hover .more,.card button:focus-visible .more{text-decoration:underline;text-underline-offset:6px}
+.by-mouse button:focus-visible,.by-mouse .card:has(button:focus-visible){outline:none}
+.tracking,.tracking *{cursor:none !important}
+[data-header]{transition:opacity .25s}
+.hero{position:relative;box-sizing:border-box;min-height:100vh;margin:0 calc(50% - 50vw);padding:72px clamp(20px,5.5vw,80px) 56px;display:grid;grid-template:"work . experience" auto "skills . contact" 1fr "who . cta" auto / minmax(0,1fr) 38vw minmax(0,1fr);gap:28px 0}
+.hero .looks{display:contents}
+.d-head{padding:clamp(18px,3vw,36px) clamp(20px,4vw,56px) 14px}.d-body{padding:0 clamp(20px,4vw,56px) clamp(28px,4vw,56px)}
+.demo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,4vw,56px);align-items:center;margin:36px 0 44px;padding:clamp(20px,3vw,40px);background:#1D1426}
+.pick{display:block;box-sizing:border-box;width:100%;min-height:44px;padding:10px 0;border:0;background:none;color:#EFE8F5;font:inherit;line-height:1.4;text-align:left;cursor:pointer}
+.pick span{display:block;font-size:16px;color:#B9ACC6}.pick[aria-pressed=true] b,.pick:hover b{color:#FFB02E}
+.btn{min-height:44px;padding:0 20px;border:2px solid #EFE8F5;border-radius:2px;background:none;color:#EFE8F5;font:inherit;font-weight:600;cursor:pointer}.btn.main{border-color:#FFB02E;background:#FFB02E;color:#1D1426}
+.field{display:block;box-sizing:border-box;width:100%;min-height:44px;margin-top:4px;padding:0 14px;border:1px solid #8D7DA0;border-radius:2px;background:#2D2039;color:#EFE8F5;font:inherit}
+input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeholder{color:#A898BA}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.steps{margin:0;padding:0;list-style:none}.steps li{display:flex;gap:14px;padding:7px 0;opacity:.6;transition:opacity .25s}.steps li[data-on]{opacity:1}.steps li span{flex:none;width:1ch;font-weight:600}
+@media (max-width:760px){.demo{grid-template-columns:minmax(0,1fr)}}
+.look{display:block;align-self:start;justify-self:start;max-width:280px;min-height:44px;color:#EFE8F5;text-decoration:none;transition:opacity .3s}
+.look:hover{color:#EFE8F5}.look b{transition:color .3s}
+.look:nth-child(even){justify-self:end;text-align:right}
+.look:nth-child(n+3){align-self:center}
+.look:hover b,.look:focus-visible b,.look[data-seen] b{color:#FFB02E}
+.looks:has(.look:hover,.look:focus-visible) .look:not(:hover,:focus-visible){opacity:.55}
+.who{grid-area:who;max-width:360px}
+.cta{grid-area:cta;align-self:end;justify-content:flex-end}
+@media (min-height:1601px){.hero{min-height:900px}}
+@media (min-width:900px) and (max-height:700px){.hero{padding-top:40px;padding-bottom:32px;gap:14px 0}}
+@media (max-width:899px){
+.hero{padding-top:min(48svh,440px);padding-bottom:40px;grid-template:"who" auto "looks" auto "cta" auto / minmax(0,1fr);gap:24px;align-content:start}
+.hero .looks{grid-area:looks;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.look,.look:nth-child(even),.look:nth-child(n+3){grid-area:auto !important;justify-self:start;align-self:start;text-align:left}
+.who{max-width:560px}.cta{justify-content:flex-start}
+.has-face #contact{padding-bottom:380px !important}
+}
+@media (prefers-reduced-motion:reduce){.look,.look b,.steps li,[data-header]{transition:none}}
+@media (max-width:480px){.cta a{padding:0 20px !important}}
+@media (max-width:640px){.nav .home{display:none !important}.nav{justify-content:center !important}}
+</style>
+<script src="assets/hero.js" defer></script>
+</head>
+<body>
+<div id="page" style="background: #1D1426; color: #EFE8F5; font-family: 'IBM Plex Sans Thai', 'Segoe UI', sans-serif; font-size: 18px; line-height: 1.6; overflow-x: clip">
+
+<canvas data-scene data-points="assets/face-points.bin" aria-hidden="true" style="position: fixed; left: 0; top: 0; width: 100%; z-index: 0; pointer-events: none"></canvas>
+
+<header data-behind data-header style="visibility: hidden; opacity: 0; position: fixed; top: 0; left: 0; right: 0; z-index: 20; background: rgba(29, 20, 38, 0.99)">
+<div data-progress aria-hidden="true" style="height: 2px; background: #EFE8F5; transform: scaleX(0); transform-origin: 0 50%"></div>
+<nav class="nav" aria-label="Main" style="max-width: 1280px; margin: 0 auto; padding: 8px clamp(20px, 5.5vw, 80px); display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: 16px">
+<a class="home" href="#top" style="display: inline-flex; align-items: center; min-height: 44px; font-weight: 600">Naratip Prasert</a>
+<div style="display: flex; gap: clamp(16px, 3vw, 40px)">
+<a data-nav href="#work" style="display: inline-flex; align-items: center; min-height: 44px">Work</a>
+<a data-nav href="#experience" style="display: inline-flex; align-items: center; min-height: 44px">Experience</a>
+<a data-nav href="#skills" style="display: inline-flex; align-items: center; min-height: 44px">Skills</a>
+<a data-nav href="#contact" style="display: inline-flex; align-items: center; min-height: 44px">Contact</a>
+</div>
+</nav>
+</header>
+
+<main data-behind style="position: relative; z-index: 1; max-width: 1280px; margin: 0 auto; padding: 0 clamp(20px, 5.5vw, 80px)">
+
+<section id="top" class="hero">
+<div data-head data-boot data-type="Naratip" aria-hidden="true" style="display: none; position: absolute; left: 0; top: 0"></div>
+<div class="who">
+<h1 style="margin: 0; font-size: clamp(42px, 5vw, 72px); font-weight: 700; line-height: 0.95; letter-spacing: -0.025em">Naratip Prasert</h1>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.5">I'm a third-year Computer Engineering student (CEDT) at Chulalongkorn University, looking for a Full-Stack &amp; Data Engineer Intern role.</p>
+</div>
+<nav class="looks" aria-label="Sections">
+<a class="look" data-look="work" href="#work" style="grid-area: work">
+<b style="display: block; font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: clamp(26px, 2.4vw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em">Work</b>
+<span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.45; color: #B9ACC6">Zero-Touch, Japanese Flashcards</span>
+</a>
+<a class="look" data-look="experience" href="#experience" style="grid-area: experience">
+<b style="display: block; font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: clamp(26px, 2.4vw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em">Experience</b>
+<span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.45; color: #B9ACC6">BJC, Royal Thai Police</span>
+</a>
+<a class="look" data-look="skills" href="#skills" style="grid-area: skills">
+<b style="display: block; font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: clamp(26px, 2.4vw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em">Skills</b>
+<span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.45; color: #B9ACC6">Web, data, computer vision</span>
+</a>
+<a class="look" data-look="contact" href="#contact" style="grid-area: contact">
+<b style="display: block; font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: clamp(26px, 2.4vw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em">Contact</b>
+<span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.45; color: #B9ACC6">Email, GitHub, LinkedIn</span>
+</a>
+</nav>
+<div class="cta" style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#work" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; background: #FFB02E; color: #1D1426; border-radius: 2px; font-weight: 600; text-decoration: none">View work</a>
+<a href="resume.pdf" download style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 26px; box-sizing: border-box; border: 2px solid #EFE8F5; color: #EFE8F5; border-radius: 2px; font-weight: 600; text-decoration: none">Download resume</a>
+</div>
+</section>
+
+<section id="work" style="padding: 120px 0 0">
+<h2 style="margin: 0 0 56px; font-size: clamp(40px, 5.6vw, 80px); font-weight: 700; line-height: 1; letter-spacing: -0.03em">Selected work</h2>
+
+<article class="card" data-card="zero-touch" data-type="computer vision" style="display: flex; flex-direction: column; gap: 28px">
+<div data-frame style="position: relative; overflow: hidden; aspect-ratio: 1920 / 1030; background: #281C34">
+<div data-shift style="position: absolute; inset: -8px">
+<img loading="lazy" src="images/zero-touch.jpg" alt="Zero-Touch running over a burger ordering kiosk: the camera preview tracks the points of an open hand and shows the system as active" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+</div>
+<div data-cover aria-hidden="true" style="position: absolute; inset: 0; background: #1D1426; transform: scaleY(0); transform-origin: 50% 100%"></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px 64px">
+<div>
+<h3 style="margin: 0; font-size: clamp(32px, 4vw, 56px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em">Zero-Touch</h3>
+<p style="margin: 10px 0 0; color: #B9ACC6">Computer vision</p>
+</div>
+<div>
+<p style="margin: 0; font-size: 21px; line-height: 1.5">Controls a computer with hand gestures through a webcam: move, click and scroll without touching anything.</p>
+<p style="margin: 8px 0 0; color: #B9ACC6">Python, MediaPipe, OpenCV</p>
+<button type="button" aria-label="Details: Zero-Touch" aria-haspopup="dialog" style="margin: 8px 0 0; padding: 0; min-height: 44px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer"><span class="more">Details</span></button>
+</div>
+</div>
+</article>
+
+<article class="card" data-card="flashcards" data-type="web app" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px 64px; align-items: end; margin-top: 96px">
+<div data-frame style="position: relative; overflow: hidden; aspect-ratio: 1 / 1; background: #281C34">
+<div data-shift style="position: absolute; inset: -8px">
+<img loading="lazy" src="images/flashcards.jpg" alt="Two phone screens of the flashcard app: a word list with progress counts, and the list of vocabulary chapters" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+</div>
+<div data-cover aria-hidden="true" style="position: absolute; inset: 0; background: #1D1426; transform: scaleY(0); transform-origin: 50% 100%"></div>
+</div>
+<div>
+<h3 style="margin: 0; font-size: clamp(32px, 4vw, 56px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em">Japanese Flashcards</h3>
+<p style="margin: 8px 0 0; color: #B9ACC6">Web app</p>
+<p style="margin: 20px 0 0; font-size: 21px; line-height: 1.5">Japanese vocabulary practice that installs on a phone, works offline and syncs across devices.</p>
+<p style="margin: 6px 0 0; color: #B9ACC6">JavaScript, PWA, Firebase</p>
+<button type="button" aria-label="Details: Japanese Flashcards" aria-haspopup="dialog" style="margin: 6px 0 0; padding: 0; min-height: 44px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer"><span class="more">Details</span></button>
+</div>
+</article>
+</section>
+
+<section id="experience" style="padding: 176px 0 0">
+<h2 style="margin: 0 0 56px; font-size: clamp(40px, 5.6vw, 80px); font-weight: 700; line-height: 1; letter-spacing: -0.03em">Experience</h2>
+<div style="display: flex; flex-direction: column; gap: 96px">
+<article class="card" data-card="spes" data-type="web app" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px 64px">
+<div>
+<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em">Berli Jucker (BJC)</h3>
+<p style="margin: 8px 0 0; color: #B9ACC6">Data Engineer Intern, Jun to Aug 2026</p>
+</div>
+<div>
+<div data-frame style="position: relative; overflow: hidden; aspect-ratio: 1982 / 958; background: #281C34">
+<div data-shift style="position: absolute; inset: -8px">
+<img loading="lazy" src="images/spes-login.jpg" alt="Login page of SPES, the supplier evaluation web app, with a green illustration of a BJC Big C building" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+</div>
+<div data-cover aria-hidden="true" style="position: absolute; inset: 0; background: #1D1426; transform: scaleY(0); transform-origin: 50% 100%"></div>
+</div>
+<p style="margin: 24px 0 0; font-size: 21px; line-height: 1.55">Built SPES end to end, a web system for the Group Central Procurement team that replaces supplier evaluation in Excel.</p>
+<p style="margin: 8px 0 0; color: #B9ACC6">TypeScript, Next.js, Express, PostgreSQL</p>
+<button type="button" aria-label="Details: SPES at Berli Jucker" aria-haspopup="dialog" style="margin: 8px 0 0; padding: 0; min-height: 44px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer"><span class="more">Details</span></button>
+</div>
+</article>
+<article class="card" data-card="scraper" data-type="web scraping" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px 64px">
+<div>
+<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em">Royal Thai Police</h3>
+<p style="margin: 8px 0 0; color: #B9ACC6">Data Engineer Intern, Jun to Aug 2025</p>
+</div>
+<div>
+<div data-frame style="position: relative; overflow: hidden; aspect-ratio: 1920 / 990; background: #281C34">
+<div data-shift style="position: absolute; inset: -8px">
+<img loading="lazy" src="images/scraper.jpg" alt="Home page of ScaperX, titled Unified Scraper, with one tool for DuckDuckGo search and one for X" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+</div>
+<div data-cover aria-hidden="true" style="position: absolute; inset: 0; background: #1D1426; transform: scaleY(0); transform-origin: 50% 100%"></div>
+</div>
+<p style="margin: 24px 0 0; font-size: 21px; line-height: 1.55">Built ScaperX, a web scraping platform that collects and organizes online data for anti-trafficking work, under strict confidentiality.</p>
+<p style="margin: 8px 0 0; color: #B9ACC6">Python, FastAPI, Selenium, Next.js</p>
+<button type="button" aria-label="Details: ScaperX at Royal Thai Police" aria-haspopup="dialog" style="margin: 8px 0 0; padding: 0; min-height: 44px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer"><span class="more">Details</span></button>
+</div>
+</article>
+</div>
+</section>
+
+<section id="skills" style="padding: 176px 0 0">
+<h2 style="margin: 0 0 56px; font-size: clamp(40px, 5.6vw, 80px); font-weight: 700; line-height: 1; letter-spacing: -0.03em">Skills</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(max(300px, 40%), 100%), 1fr)); gap: 48px 64px">
+<div>
+<h3 style="margin: 0; font-family: inherit; font-size: 18px; font-weight: 400; color: #B9ACC6">Programming</h3>
+<p style="margin: 6px 0 0; font-size: clamp(22px, 2.1vw, 28px); line-height: 1.4">Python, JavaScript, TypeScript, SQL</p>
+</div>
+<div>
+<h3 style="margin: 0; font-family: inherit; font-size: 18px; font-weight: 400; color: #B9ACC6">Data and machine learning</h3>
+<p style="margin: 6px 0 0; font-size: clamp(22px, 2.1vw, 28px); line-height: 1.4">EDA, feature engineering, LightGBM, XGBoost, CatBoost, web scraping with Selenium</p>
+</div>
+<div>
+<h3 style="margin: 0; font-family: inherit; font-size: 18px; font-weight: 400; color: #B9ACC6">Computer vision</h3>
+<p style="margin: 6px 0 0; font-size: clamp(22px, 2.1vw, 28px); line-height: 1.4">MediaPipe, OpenCV</p>
+</div>
+<div>
+<h3 style="margin: 0; font-family: inherit; font-size: 18px; font-weight: 400; color: #B9ACC6">Web and databases</h3>
+<p style="margin: 6px 0 0; font-size: clamp(22px, 2.1vw, 28px); line-height: 1.4">React, Next.js, Express, FastAPI, PostgreSQL, Firebase, Docker</p>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding: 176px 0 160px">
+<h2 style="margin: 0 0 56px; font-size: clamp(40px, 5.6vw, 80px); font-weight: 700; line-height: 1; letter-spacing: -0.03em">Contact</h2>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<a href="mailto:naratip.pras@gmail.com" style="font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: clamp(28px, 4.4vw, 60px); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; text-decoration-thickness: 2px; text-underline-offset: 0.16em; overflow-wrap: anywhere">naratip.pras@gmail.com</a>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; font-size: 21px">
+<a href="https://github.com/Naratip-Prasert" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">GitHub</a>
+<a href="https://www.linkedin.com/in/naratip-prasert-b85939427/" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">LinkedIn</a>
+</div>
+</div>
+</section>
+</main>
+
+<div data-detail="zero-touch" style="display: none; position: fixed; inset: 0; z-index: 50; place-items: center">
+<div data-backdrop style="position: absolute; inset: 0; background: #1D1426; opacity: 0.88"></div>
+<div data-panel role="dialog" aria-modal="true" aria-labelledby="d-zero" tabindex="-1" style="position: relative; width: min(1120px, calc(100% - 32px)); outline: none">
+<div data-sheet aria-hidden="true" style="position: absolute; inset: 0; background: #2D2039; transform-origin: 0 0"></div>
+<div data-body style="position: relative; box-sizing: border-box; max-height: calc(100vh - 32px); overflow: auto; overscroll-behavior: contain">
+<div class="d-head" style="position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #2D2039">
+<h2 id="d-zero" style="margin: 0; font-size: clamp(28px, 4vw, 52px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em">Zero-Touch</h2>
+<button type="button" data-close style="flex: none; min-height: 44px; padding: 0 8px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer">Close</button>
+</div>
+<div class="d-body">
+<p style="margin: 0; color: #C6BAD2">Computer vision</p>
+<p style="margin: 14px 0 0; max-width: 760px; font-size: clamp(20px, 2vw, 25px); line-height: 1.45">Move, click and scroll on a computer with one hand in front of a camera.</p>
+<div class="demo" data-demo="zero-touch" role="group" aria-label="Gesture demo">
+<div>
+<svg data-hand viewBox="-130 -168 260 212" role="img" aria-label="A hand drawn as 21 tracked points, showing the chosen gesture" style="display: block; width: 100%; max-height: 400px">
+<g data-zones fill="none" stroke="#8D7DA0" stroke-width="1" stroke-dasharray="4 5" opacity="0"><line x1="-124" y1="-108" x2="124" y2="-108"></line><line x1="-124" y1="-16" x2="124" y2="-16"></line></g>
+<g data-pose>
+<g stroke="#A898BA" stroke-width="1.6" stroke-linecap="round">
+<line data-bone x1="0.0" y1="0.0" x2="-19.8" y2="-14.4"></line>
+<line data-bone x1="-19.8" y1="-14.4" x2="-35.9" y2="-34.7"></line>
+<line data-bone x1="-35.9" y1="-34.7" x2="-48.3" y2="-49.1"></line>
+<line data-bone x1="-48.3" y1="-49.1" x2="-59.4" y2="-58.5"></line>
+<line data-bone x1="0.0" y1="0.0" x2="-13.6" y2="-61.3"></line>
+<line data-bone x1="-13.6" y1="-61.3" x2="-18.6" y2="-85.9"></line>
+<line data-bone x1="-18.6" y1="-85.9" x2="-21.5" y2="-101.3"></line>
+<line data-bone x1="-21.5" y1="-101.3" x2="-23.3" y2="-114.5"></line>
+<line data-bone x1="-13.6" y1="-61.3" x2="0.0" y2="-62.0"></line>
+<line data-bone x1="0.0" y1="-62.0" x2="0.2" y2="-88.8"></line>
+<line data-bone x1="0.2" y1="-88.8" x2="0.9" y2="-105.8"></line>
+<line data-bone x1="0.9" y1="-105.8" x2="1.6" y2="-120.2"></line>
+<line data-bone x1="0.0" y1="-62.0" x2="12.6" y2="-57.5"></line>
+<line data-bone x1="12.6" y1="-57.5" x2="16.1" y2="-82.5"></line>
+<line data-bone x1="16.1" y1="-82.5" x2="18.2" y2="-98.4"></line>
+<line data-bone x1="18.2" y1="-98.4" x2="19.4" y2="-112.6"></line>
+<line data-bone x1="12.6" y1="-57.5" x2="24.4" y2="-48.6"></line>
+<line data-bone x1="24.4" y1="-48.6" x2="32.4" y2="-65.1"></line>
+<line data-bone x1="32.4" y1="-65.1" x2="37.2" y2="-77.0"></line>
+<line data-bone x1="37.2" y1="-77.0" x2="40.7" y2="-88.4"></line>
+<line data-bone x1="0.0" y1="0.0" x2="24.4" y2="-48.6"></line>
+</g>
+<g fill="#EFE8F5">
+<circle data-joint cx="0.0" cy="0.0" r="3.2"></circle>
+<circle data-joint cx="-19.8" cy="-14.4" r="3.2"></circle>
+<circle data-joint cx="-35.9" cy="-34.7" r="3.2"></circle>
+<circle data-joint cx="-48.3" cy="-49.1" r="3.2"></circle>
+<circle data-joint cx="-59.4" cy="-58.5" r="3.2"></circle>
+<circle data-joint cx="-13.6" cy="-61.3" r="3.2"></circle>
+<circle data-joint cx="-18.6" cy="-85.9" r="3.2"></circle>
+<circle data-joint cx="-21.5" cy="-101.3" r="3.2"></circle>
+<circle data-joint cx="-23.3" cy="-114.5" r="3.2"></circle>
+<circle data-joint cx="0.0" cy="-62.0" r="3.2"></circle>
+<circle data-joint cx="0.2" cy="-88.8" r="3.2"></circle>
+<circle data-joint cx="0.9" cy="-105.8" r="3.2"></circle>
+<circle data-joint cx="1.6" cy="-120.2" r="3.2"></circle>
+<circle data-joint cx="12.6" cy="-57.5" r="3.2"></circle>
+<circle data-joint cx="16.1" cy="-82.5" r="3.2"></circle>
+<circle data-joint cx="18.2" cy="-98.4" r="3.2"></circle>
+<circle data-joint cx="19.4" cy="-112.6" r="3.2"></circle>
+<circle data-joint cx="24.4" cy="-48.6" r="3.2"></circle>
+<circle data-joint cx="32.4" cy="-65.1" r="3.2"></circle>
+<circle data-joint cx="37.2" cy="-77.0" r="3.2"></circle>
+<circle data-joint cx="40.7" cy="-88.4" r="3.2"></circle>
+</g>
+</g>
+<circle data-click r="16" fill="none" stroke="#FFB02E" stroke-width="1.6" opacity="0"></circle>
+<circle data-spot r="5" fill="#FFB02E"></circle>
+</svg>
+<div aria-hidden="true" style="height: 3px; background: #46374F"><div data-hold style="height: 3px; background: #EFE8F5; transform: scaleX(0); transform-origin: 0 50%"></div></div>
+<p data-state role="status" style="margin: 10px 0 0; color: #C6BAD2">System off</p>
+</div>
+<div>
+<h3 style="margin: 0 0 6px; font-size: 24px; font-weight: 600; line-height: 1.2">Pick a gesture</h3>
+<p style="margin: 0 0 14px; color: #C6BAD2">These poses come from the hand data I recorded to train the model.</p>
+<button type="button" class="pick" data-gesture="palm" aria-pressed="true"><b>Open palm</b><span>Hold for 3 seconds to switch it on.</span></button>
+<button type="button" class="pick" data-gesture="move" aria-pressed="false"><b>Move the hand</b><span>The cursor follows the middle of thumb and index finger.</span></button>
+<button type="button" class="pick" data-gesture="pinch" aria-pressed="false"><b>Pinch</b><span>Thumb and index finger together: click.</span></button>
+<button type="button" class="pick" data-gesture="scroll" aria-pressed="false"><b>Hand high or low</b><span>Stay there for 2 seconds: scroll up or down.</span></button>
+<button type="button" class="pick" data-gesture="fist" aria-pressed="false"><b>Fist</b><span>Hold for 3 seconds to switch it off.</span></button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 36px 48px">
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Problem</h3><p style="margin: 0">Shared screens such as food ordering kiosks need people to touch them. Zero-Touch swaps the touch for hand gestures.</p></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">What I did</h3><ul style="margin: 0; padding: 0 0 0 20px">
+<li style="margin: 0 0 10px">Recorded 7,054 hand samples and trained a scikit-learn model that tells an open palm, a fist and a pinch apart from 21 points.</li>
+<li style="margin: 0 0 10px">Mapped the hand to the cursor with smoothing that adapts to speed.</li>
+<li style="margin: 0 0 10px">Prevented accidental input with a 3-second palm hold to start and an automatic switch-off when no hand is in view.</li>
+</ul></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Result</h3><p style="margin: 0">Runs a full-screen food ordering kiosk with menus, cart and payment. It works with a built-in webcam or a phone camera.</p><a href="https://github.com/Naratip-Prasert/Zero-Touch" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">Code on GitHub</a></div>
+</div>
+<p style="margin: 40px 0 0; color: #C6BAD2">Built with Python, OpenCV, MediaPipe, scikit-learn, PyAutoGUI, Tkinter and NumPy</p>
+</div>
+</div>
+</div>
+</div>
+
+<div data-detail="flashcards" style="display: none; position: fixed; inset: 0; z-index: 50; place-items: center">
+<div data-backdrop style="position: absolute; inset: 0; background: #1D1426; opacity: 0.88"></div>
+<div data-panel role="dialog" aria-modal="true" aria-labelledby="d-flash" tabindex="-1" style="position: relative; width: min(1120px, calc(100% - 32px)); outline: none">
+<div data-sheet aria-hidden="true" style="position: absolute; inset: 0; background: #2D2039; transform-origin: 0 0"></div>
+<div data-body style="position: relative; box-sizing: border-box; max-height: calc(100vh - 32px); overflow: auto; overscroll-behavior: contain">
+<div class="d-head" style="position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #2D2039">
+<h2 id="d-flash" style="margin: 0; font-size: clamp(28px, 4vw, 52px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em">Japanese Flashcards</h2>
+<button type="button" data-close style="flex: none; min-height: 44px; padding: 0 8px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer">Close</button>
+</div>
+<div class="d-body">
+<p style="margin: 0; color: #C6BAD2">Web app</p>
+<p style="margin: 14px 0 0; max-width: 760px; font-size: clamp(20px, 2vw, 25px); line-height: 1.45">Vocabulary practice that keeps your progress the same on every device.</p>
+<div class="demo" data-demo="flashcards" role="group" aria-label="Flashcard demo">
+<div>
+<button type="button" data-flip aria-label="Flip the card" style="display: block; width: 100%; height: clamp(230px, 30vw, 320px); padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; perspective: 1200px">
+<span data-turn style="position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d">
+<span class="face" style="background: #EFE8F5; color: #1D1426"><span data-word lang="ja" style="font-size: clamp(56px, 8vw, 96px); font-weight: 600; line-height: 1.1">科学</span></span>
+<span class="face" style="background: #3B2C49; transform: rotateY(180deg)"><span data-read lang="ja" style="font-size: clamp(30px, 4vw, 44px); line-height: 1.2">かがく</span><span data-thai lang="th" style="font-size: 24px">วิทยาศาสตร์</span><span data-eng style="color: #C6BAD2">science</span></span>
+</span>
+</button>
+</div>
+<div>
+<h3 style="margin: 0 0 6px; font-size: 24px; font-weight: 600; line-height: 1.2">Try eight of the words</h3>
+<p data-count role="status" style="margin: 0 0 18px; color: #C6BAD2">Card 1 of 8. Remembered: 0</p>
+<div aria-hidden="true" style="height: 3px; margin: 0 0 24px; background: #46374F"><div data-bar style="height: 3px; background: #EFE8F5; transform: scaleX(0); transform-origin: 0 50%"></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button type="button" class="btn main" data-got>I remember it</button>
+<button type="button" class="btn" data-next>Next card</button>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 36px 48px">
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Problem</h3><p style="margin: 0">People study vocabulary on more than one device, so their progress has to follow them.</p></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">What I did</h3><ul style="margin: 0; padding: 0 0 0 20px">
+<li style="margin: 0 0 10px">Built a web app that installs on a phone and works offline.</li>
+<li style="margin: 0 0 10px">Added login and live sync, so a word marked on one device is marked on the others.</li>
+<li style="margin: 0 0 10px">Made word lists with progress, stars, audio and search, next to the flashcards.</li>
+</ul></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Result</h3><p style="margin: 0">Live, with 570 words in six chapters.</p><a href="https://naratip-prasert.github.io/Tat-flashcards/" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">Open the app</a></div>
+</div>
+<p style="margin: 40px 0 0; color: #C6BAD2">Built with JavaScript, HTML, CSS, and Firebase for login and data</p>
+</div>
+</div>
+</div>
+</div>
+
+<div data-detail="spes" style="display: none; position: fixed; inset: 0; z-index: 50; place-items: center">
+<div data-backdrop style="position: absolute; inset: 0; background: #1D1426; opacity: 0.88"></div>
+<div data-panel role="dialog" aria-modal="true" aria-labelledby="d-spes" tabindex="-1" style="position: relative; width: min(1120px, calc(100% - 32px)); outline: none">
+<div data-sheet aria-hidden="true" style="position: absolute; inset: 0; background: #2D2039; transform-origin: 0 0"></div>
+<div data-body style="position: relative; box-sizing: border-box; max-height: calc(100vh - 32px); overflow: auto; overscroll-behavior: contain">
+<div class="d-head" style="position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #2D2039">
+<h2 id="d-spes" style="margin: 0; font-size: clamp(28px, 4vw, 52px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em">SPES</h2>
+<button type="button" data-close style="flex: none; min-height: 44px; padding: 0 8px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer">Close</button>
+</div>
+<div class="d-body">
+<p style="margin: 0; color: #C6BAD2">Internship at Berli Jucker (BJC), Group Central Procurement</p>
+<p style="margin: 14px 0 0; max-width: 760px; font-size: clamp(20px, 2vw, 25px); line-height: 1.45">A supplier evaluation system I built end to end, from requirements to user acceptance testing.</p>
+<div class="demo" data-demo="spes" role="group" aria-label="Evaluation demo">
+<div>
+<h3 style="margin: 0 0 6px; font-size: 24px; font-weight: 600; line-height: 1.2">Follow one evaluation</h3>
+<p style="margin: 0 0 20px; color: #C6BAD2">Example scores. Move them, then send them for review.</p>
+<label style="display: block; margin: 0 0 18px">Business user: <output data-out="a">84</output><input type="range" data-score="a" min="0" max="100" value="84" style="display: block; width: 100%; height: 44px; margin: 0; accent-color: #EFE8F5"></label>
+<label style="display: block; margin: 0">Buyer: <output data-out="b">76</output><input type="range" data-score="b" min="0" max="100" value="76" style="display: block; width: 100%; height: 44px; margin: 0; accent-color: #EFE8F5"></label>
+</div>
+<div>
+<ol class="steps">
+<li data-step data-on><span>1</span>Admin uploads the suppliers from Excel</li>
+<li data-step data-on><span>2</span>A business user and a buyer both score</li>
+<li data-step><span>3</span>A supervisor approves or returns it</li>
+<li data-step><span>4</span>Completed, with the trail kept</li>
+</ol>
+<p style="margin: 22px 0 4px; font-size: clamp(24px, 2.6vw, 34px); font-weight: 600; line-height: 1.2">Average <span data-avg>80.0</span>, grade <span data-grade>B</span></p>
+<p data-flow role="status" style="margin: 0 0 18px; color: #C6BAD2">Waiting for both scores</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button type="button" class="btn main" data-act="send">Send for review</button>
+<button type="button" class="btn main" data-act="approve" style="display: none">Approve</button>
+<button type="button" class="btn" data-act="return" style="display: none">Return</button>
+<button type="button" class="btn" data-act="again" style="display: none">Start again</button>
+</div>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 36px 48px">
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Problem</h3><p style="margin: 0">Supplier evaluation across BJC Group ran on Excel files.</p></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">What I did</h3><ul style="margin: 0; padding: 0 0 0 20px">
+<li style="margin: 0 0 10px">Designed both the interface and the business logic of an approval workflow with four roles, so every evaluation has a clear owner.</li>
+<li style="margin: 0 0 10px">Built an Excel upload that lets the procurement team import supplier lists and adjust criteria without a developer. Tested with a 100-record list.</li>
+<li style="margin: 0 0 10px">Added email reminders and admin pages.</li>
+</ul></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Result</h3><p style="margin: 0">Handed a working system to the development team for rollout, with a user manual and a technical specification.</p><a href="https://github.com/Naratip-Prasert/supplier-eval-app" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">Code on GitHub</a></div>
+</div>
+<p style="margin: 40px 0 0; color: #C6BAD2">Built with Next.js, Express, TypeScript and PostgreSQL</p>
+</div>
+</div>
+</div>
+</div>
+
+<div data-detail="scraper" style="display: none; position: fixed; inset: 0; z-index: 50; place-items: center">
+<div data-backdrop style="position: absolute; inset: 0; background: #1D1426; opacity: 0.88"></div>
+<div data-panel role="dialog" aria-modal="true" aria-labelledby="d-scraper" tabindex="-1" style="position: relative; width: min(1120px, calc(100% - 32px)); outline: none">
+<div data-sheet aria-hidden="true" style="position: absolute; inset: 0; background: #2D2039; transform-origin: 0 0"></div>
+<div data-body style="position: relative; box-sizing: border-box; max-height: calc(100vh - 32px); overflow: auto; overscroll-behavior: contain">
+<div class="d-head" style="position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #2D2039">
+<h2 id="d-scraper" style="margin: 0; font-size: clamp(28px, 4vw, 52px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em">ScaperX</h2>
+<button type="button" data-close style="flex: none; min-height: 44px; padding: 0 8px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer">Close</button>
+</div>
+<div class="d-body">
+<p style="margin: 0; color: #C6BAD2">Internship at Royal Thai Police</p>
+<p style="margin: 14px 0 0; max-width: 760px; font-size: clamp(20px, 2vw, 25px); line-height: 1.45">A web scraping platform for DuckDuckGo search and X that turns scattered posts into structured data.</p>
+<div class="demo" data-demo="scraper" role="group" aria-label="Query demo">
+<div>
+<h3 style="margin: 0 0 6px; font-size: 24px; font-weight: 600; line-height: 1.2">Build a search</h3>
+<p style="margin: 0 0 18px; color: #C6BAD2">The same rules the app uses. This only writes the query, it does not search.</p>
+<div style="display: grid; gap: 14px">
+<label style="display: block">Words<input type="text" class="field" data-q="words" value="open data" placeholder="open data" autocomplete="off" spellcheck="false"></label>
+<label style="display: block">Exact phrase<input type="text" class="field" data-q="exact" value="annual report" placeholder="annual report" autocomplete="off" spellcheck="false"></label>
+<label style="display: block">Leave out (commas between words)<input type="text" class="field" data-q="minus" value="jobs" placeholder="jobs, news" autocomplete="off" spellcheck="false"></label>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px">
+<label style="display: block">File type<input type="text" class="field" data-q="type" value="pdf" placeholder="pdf" autocomplete="off" spellcheck="false"></label>
+<label style="display: block">Site<input type="text" class="field" data-q="site" value="go.th" placeholder="go.th" autocomplete="off" spellcheck="false"></label>
+</div>
+</div>
+</div>
+<div>
+<p style="margin: 0 0 8px; color: #C6BAD2">Query sent to DuckDuckGo</p>
+<output data-query style="display: block; padding: 18px 20px; background: #2D2039; font-size: 20px; line-height: 1.5; overflow-wrap: anywhere">open data "annual report" -jobs filetype:pdf site:go.th</output>
+<ol class="steps" style="margin-top: 28px">
+<li data-step data-on><span>1</span>The page sends the query to a Python service</li>
+<li data-step data-on><span>2</span>A browser collects results while progress streams back</li>
+<li data-step data-on><span>3</span>Results land in a table you can filter</li>
+<li data-step data-on><span>4</span>Export to CSV or Excel</li>
+</ol>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 36px 48px">
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Problem</h3><p style="margin: 0">Online posts are scattered across search results and X, which makes them hard to review.</p></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">What I did</h3><ul style="margin: 0; padding: 0 0 0 20px">
+<li style="margin: 0 0 10px">Split it into a web page and a separate Python service that works in the background and streams its progress.</li>
+<li style="margin: 0 0 10px">Added filters for keywords, dates, sites and file types.</li>
+<li style="margin: 0 0 10px">Added CSV and Excel export, so results can be analysed directly in a spreadsheet.</li>
+</ul></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Result</h3><p style="margin: 0">Scattered posts become datasets ready for a spreadsheet. The cases and the data stay confidential.</p></div>
+</div>
+<p style="margin: 40px 0 0; color: #C6BAD2">Built with Python, FastAPI, Selenium, Beautiful Soup, Pandas and Next.js</p>
+</div>
+</div>
+</div>
+</div>
+
+<p data-note role="status" style="position: fixed; left: 50%; bottom: 24px; z-index: 60; box-sizing: border-box; width: max-content; max-width: calc(100% - 32px); margin: 0; padding: 12px 20px; background: #EFE8F5; color: #1D1426; font-size: 16px; transform: translateX(-50%); opacity: 0; pointer-events: none"></p>
+
+<div data-cursor aria-hidden="true" style="display: none; position: fixed; inset: 0; z-index: 90; overflow: hidden; pointer-events: none">
+<div data-ring style="position: absolute; left: -36px; top: -36px; width: 72px; height: 72px; box-sizing: border-box; border: 1.5px solid #FFB02E; border-radius: 50%; opacity: 0"></div>
+<div data-corner style="position: absolute; left: 0; top: 0; width: 0; height: 0"><div style="position: absolute; left: 0; top: 0; width: 32px; height: 2px; background: #FFB02E; transform-origin: 0 0"></div><div style="position: absolute; left: 0; top: 0; width: 2px; height: 32px; background: #FFB02E; transform-origin: 0 0"></div></div>
+<div data-corner style="position: absolute; left: 0; top: 0; width: 0; height: 0"><div style="position: absolute; right: 0; top: 0; width: 32px; height: 2px; background: #FFB02E; transform-origin: 100% 0"></div><div style="position: absolute; right: 0; top: 0; width: 2px; height: 32px; background: #FFB02E; transform-origin: 100% 0"></div></div>
+<div data-corner style="position: absolute; left: 0; top: 0; width: 0; height: 0"><div style="position: absolute; left: 0; bottom: 0; width: 32px; height: 2px; background: #FFB02E; transform-origin: 0 100%"></div><div style="position: absolute; left: 0; bottom: 0; width: 2px; height: 32px; background: #FFB02E; transform-origin: 0 100%"></div></div>
+<div data-corner style="position: absolute; left: 0; top: 0; width: 0; height: 0"><div style="position: absolute; right: 0; bottom: 0; width: 32px; height: 2px; background: #FFB02E; transform-origin: 100% 100%"></div><div style="position: absolute; right: 0; bottom: 0; width: 2px; height: 32px; background: #FFB02E; transform-origin: 100% 100%"></div></div>
+<div data-tag style="position: absolute; left: 0; top: 0; padding: 3px 9px; background: #FFB02E; color: #1D1426; font-size: 14px; font-weight: 600; line-height: 20px; white-space: nowrap; opacity: 0"></div>
+<div data-dot style="position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%; background: #FFB02E; box-shadow: 0 0 0 1.5px #1D1426; opacity: 0"></div>
+</div>
+</div>
+
+<script>
+const HANDS = {"open":[[0.0,0.0],[-19.8,-14.4],[-35.9,-34.7],[-48.3,-49.1],[-59.4,-58.5],[-13.6,-61.3],[-18.6,-85.9],[-21.5,-101.3],[-23.3,-114.5],[0.0,-62.0],[0.2,-88.8],[0.9,-105.8],[1.6,-120.2],[12.6,-57.5],[16.1,-82.5],[18.2,-98.4],[19.4,-112.6],[24.4,-48.6],[32.4,-65.1],[37.2,-77.0],[40.7,-88.4]],"fist":[[-0.0,0.0],[-18.3,-16.6],[-36.0,-38.8],[-41.0,-57.7],[-28.1,-62.2],[-14.9,-64.1],[-21.1,-69.0],[-22.9,-50.8],[-19.4,-48.7],[-0.0,-62.0],[-6.8,-62.9],[-10.9,-41.8],[-7.5,-43.0],[13.7,-55.5],[7.7,-56.1],[2.1,-36.8],[4.2,-36.2],[27.5,-47.6],[22.4,-48.7],[16.4,-35.4],[16.2,-33.0]],"pinch":[[0.0,0.0],[-15.4,-17.2],[-26.4,-39.8],[-36.5,-54.2],[-47.1,-64.9],[-10.1,-58.2],[-23.9,-70.4],[-35.9,-70.4],[-45.6,-67.6],[0.0,-62.0],[-5.4,-86.2],[-14.4,-100.4],[-23.5,-111.0],[11.1,-58.7],[12.9,-84.0],[9.0,-100.1],[4.0,-114.3],[21.3,-49.4],[29.6,-67.1],[32.3,-80.4],[32.2,-93.3]]};
+const BONES = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
+const WORDS = [["科学","かがく","วิทยาศาสตร์","science"],["理科","りか","วิทยาศาสตร์","science, as a school subject"],["理学","りがく","วิทยาศาสตร์","science, as a field of study"],["物理","ぶつり","ฟิสิกส์","physics"],["化学","かがく","เคมี","chemistry"],["生物","せいぶつ","ชีววิทยา","biology"],["地学","ちがく","ธรณีวิทยา","earth science"],["天文学","てんもんがく","ดาราศาสตร์","astronomy"]];
+class Portfolio {
+  start(root) {
+    this.root = root;
+    this.offs = [];
+    this.raf = 0;
+    this.last = 0;
+    this.mouse = { x: 0, y: 0, seen: false };
+    this.box = null;            // the frame as drawn: x, y, w, h
+    this.target = null;         // the link, button or card it is locked on
+    this.pulse = 0;             // time of the last click
+    this.shifts = new Map();    // picture layers in motion
+    this.opened = null;
+    this.q = (s, el) => (el || this.root).querySelector(s);
+    this.qa = (s, el) => Array.from((el || this.root).querySelectorAll(s));
+    this.calm = matchMedia('(prefers-reduced-motion: reduce)');
+    this.fine = matchMedia('(hover: hover) and (pointer: fine)');
+
+    this.on(this.calm, 'change', () => this.modeChanged());
+    this.on(this.fine, 'change', () => this.modeChanged());
+    this.on(window, 'pointermove', (e) => this.moved(e), { passive: true });
+    this.on(window, 'pointerdown', (e) => this.pressed(e), { passive: true });
+    this.on(document.documentElement, 'pointerleave', () => this.left());
+    this.on(window, 'scroll', () => this.scrolled(), { passive: true, capture: true });
+    this.on(window, 'resize', () => this.scrolled());
+    this.on(root, 'click', (e) => this.clicked(e));
+    this.on(root, 'keydown', (e) => this.keyed(e));
+    this.on(root, 'input', (e) => this.typed(e.target));
+
+    this.modeChanged();
+    this.startFace();
+    this.setUpReveal();
+    this.scrolled();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => this.wake());
+  }
+  /* The 3D face lives in its own script; without it the page works the same. */
+  startFace() {
+    if (window.FaceScene) { if (!this.face) this.face = window.FaceScene.mount(this.root); } else this.on(window, 'face-scene', () => this.startFace());
+  }
+  stop() {
+    if (this.face) { this.face.stop(); this.face = null; }
+    (this.offs || []).forEach((off) => off());
+    this.offs = [];
+    cancelAnimationFrame(this.raf);
+    clearTimeout(this.noteTimer);
+    if (this.io) this.io.disconnect();
+    document.documentElement.classList.remove('tracking');
+  }
+  on(t, type, fn, opts) {
+    t.addEventListener(type, fn, opts);
+    this.offs.push(() => t.removeEventListener(type, fn, opts));
+  }
+
+  /* ---------- detection-frame mouse ---------- */
+  modeChanged() {
+    // On when the main pointer is a mouse, or as soon as a real mouse moves on a hybrid device.
+    this.custom = (this.fine.matches || this.sawMouse) && !this.calm.matches;
+    this.q('[data-cursor]').style.display = this.custom ? 'block' : 'none';
+    if (!this.custom) {
+      document.documentElement.classList.remove('tracking');
+      this.qa('[data-shift]').forEach((s) => { s.style.transform = ''; });
+      this.shifts.clear();
+      this.box = null;
+      this.target = null;
+      this.mouse.seen = false;
+    }
+    if (this.calm.matches) this.qa('[data-cover]').forEach((c) => { c.style.transform = 'scaleY(0)'; });
+    this.wake();
+  }
+  pick(el) {
+    if (!el || !el.closest) return null;
+    return el.closest('[data-card]') || el.closest('a[href], button, input') || el.closest('[data-head]');
+  }
+  moved(e) {
+    if (e.pointerType !== 'mouse') { this.left(); return; }
+    if (!this.custom && !this.sawMouse && (e.movementX || e.movementY)) { this.sawMouse = true; this.modeChanged(); }
+    if (!this.custom) return;
+    // Browsers send one still event on load: keep the frame on the name until a real move.
+    if (!this.mouse.seen && !e.movementX && !e.movementY) return;
+    this.mouse.x = e.clientX;
+    this.mouse.y = e.clientY;
+    if (!this.mouse.seen) {
+      this.mouse.seen = true;
+      document.documentElement.classList.add('tracking');
+      this.q('[data-dot]').style.opacity = 1;
+    }
+    // The dot never lags: it is placed here, not in the eased loop.
+    this.q('[data-dot]').style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+    this.lock(this.pick(e.target));
+    this.wake();
+  }
+  lock(el) {
+    if (el === this.target) return;
+    this.target = el;
+    const tag = this.q('[data-tag]');
+    const type = el && el.dataset.type;
+    if (type) tag.textContent = type;
+    tag.style.opacity = type ? 1 : 0;
+  }
+  left() {
+    if (!this.mouse.seen) return;
+    this.mouse.seen = false;
+    this.lock(null);
+    this.box = null;
+    this.q('[data-dot]').style.opacity = 0;
+    document.documentElement.classList.remove('tracking');
+    this.wake();
+  }
+  pressed(e) {
+    if (e.pointerType !== 'mouse') { this.left(); return; }
+    if (!this.custom) return;
+    this.pulse = performance.now();
+    const at = `translate(${e.clientX}px, ${e.clientY}px)`;
+    this.q('[data-ring]').animate(
+      [{ transform: at + ' scale(0.15)', opacity: 0.8 }, { transform: at + ' scale(1)', opacity: 0 }],
+      { duration: 480, easing: 'ease-out' });
+    this.wake();
+  }
+  goal() {
+    const vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    const el = this.mouse.seen ? this.target : (this.bootOver ? null : this.q('[data-boot]'));
+    if (el && el.isConnected) {
+      const r = el.getBoundingClientRect();
+      if (!r.width) return null;
+      const card = el.hasAttribute('data-card');
+      const pad = card ? 14 : el.hasAttribute('data-boot') ? 20 : 7;
+      // Clip a tall card's box to what is on screen, as a detector would.
+      const x0 = Math.max(r.left - pad, 4), x1 = Math.min(r.right + pad, vw - 4);
+      const y0 = card ? Math.max(r.top - pad, 72) : r.top - pad;
+      const y1 = card ? Math.min(r.bottom + pad, vh - 6) : r.bottom + pad;
+      return { x: x0, y: y0, w: Math.max(x1 - x0, 12), h: Math.max(y1 - y0, 12) };
+    }
+    if (!this.mouse.seen) return null;
+    return { x: this.mouse.x - 18, y: this.mouse.y - 18, w: 36, h: 36 };
+  }
+  squeeze(now) {
+    // 0 to 200 ms: in, back past rest, settle.
+    const p = (now - this.pulse) / 200;
+    if (!this.pulse || p >= 1) return 0;
+    if (p < 0.35) return Math.sin((p / 0.35) * Math.PI / 2);
+    const q = (p - 0.35) / 0.65;
+    return Math.cos(q * Math.PI * 1.5) * (1 - q);
+  }
+  wake() {
+    if (!this.raf) this.raf = requestAnimationFrame((t) => this.tick(t));
+  }
+  tick(now) {
+    this.raf = 0;
+    const dt = Math.min(48, this.last ? now - this.last : 16);
+    let busy = false;
+    if (this.dirty) { this.dirty = false; this.readScroll(); }
+    if (this.custom) {
+      if (this.mouse.seen) this.bootOver = true;
+      const g = this.goal();
+      const corners = this.qa('[data-corner]');
+      corners.forEach((c) => { c.style.opacity = g ? 1 : 0; });
+      if (g) {
+        if (!this.box) this.box = { ...g };
+        const b = this.box, k = 1 - Math.exp(-dt / 65);
+        for (const key of ['x', 'y', 'w', 'h']) {
+          const d = g[key] - b[key];
+          if (Math.abs(d) > 0.2) { b[key] += d * k; busy = true; } else b[key] = g[key];
+        }
+        const s = this.squeeze(now) * 9;
+        if (this.pulse && now - this.pulse < 200) busy = true;
+        const x = b.x + s, y = b.y + s, w = b.w - 2 * s, h = b.h - 2 * s;
+        const len = Math.max(10, Math.min(32, Math.min(w, h) * 0.2)) / 32;
+        const at = [[x, y], [x + w, y], [x, y + h], [x + w, y + h]];
+        corners.forEach((c, i) => {
+          c.style.transform = `translate3d(${at[i][0]}px, ${at[i][1]}px, 0)`;
+          c.children[0].style.transform = `scaleX(${len})`;
+          c.children[1].style.transform = `scaleY(${len})`;
+        });
+        this.q('[data-tag]').style.transform = `translate3d(${x}px, ${Math.max(y - 32, 76)}px, 0)`;
+      }
+      busy = this.shiftPictures(dt) || busy;
+    }
+    this.last = busy ? now : 0;
+    if (busy) this.wake();
+  }
+  shiftPictures(dt) {
+    const card = this.mouse.seen && this.target && this.target.hasAttribute('data-card') ? this.target : null;
+    const layer = card && this.q('[data-shift]', card);
+    if (layer && !this.shifts.has(layer)) this.shifts.set(layer, { x: 0, y: 0 });
+    const k = 1 - Math.exp(-dt / 110);
+    let busy = false;
+    this.shifts.forEach((s, el) => {
+      let tx = 0, ty = 0;
+      if (el === layer) {
+        const r = card.getBoundingClientRect();
+        // 6 px across and 5 px down: under 8 px even on the diagonal.
+        tx = Math.max(-1, Math.min(1, ((this.mouse.x - r.left) / r.width) * 2 - 1)) * 6;
+        ty = Math.max(-1, Math.min(1, ((this.mouse.y - r.top) / r.height) * 2 - 1)) * 5;
+      }
+      const dx = tx - s.x, dy = ty - s.y;
+      if (Math.abs(dx) + Math.abs(dy) > 0.05) { s.x += dx * k; s.y += dy * k; busy = true; } else { s.x = tx; s.y = ty; }
+      el.style.transform = `translate3d(${s.x}px, ${s.y}px, 0)`;
+      if (el !== layer && !s.x && !s.y) this.shifts.delete(el);
+    });
+    return busy;
+  }
+
+  /* ---------- scrolling: reads only, never moves the page ---------- */
+  scrolled() { this.dirty = true; this.wake(); }
+  readScroll() {
+    const vh = window.innerHeight, r = this.root.getBoundingClientRect();
+    const room = r.height - vh;
+    const p = room > 1 ? Math.max(0, Math.min(1, -r.top / room)) : 0;
+    this.q('[data-progress]').style.transform = `scaleX(${p})`;
+    // The four sections around the face already are the menu, so the bar waits until they are gone.
+    const bar = this.q('[data-header]').style, past = room > 1 && this.q('#top').getBoundingClientRect().bottom < 140;
+    bar.opacity = past ? 1 : 0;
+    bar.visibility = past ? 'visible' : 'hidden';
+    const links = this.qa('[data-nav]');
+    let current = null;
+    links.forEach((a) => {
+      const s = this.q(a.getAttribute('href'));
+      if (s && room > 1 && s.getBoundingClientRect().top <= vh * 0.4) current = a;
+    });
+    if (p > 0.995) current = links[links.length - 1];
+    links.forEach((a) => { if (a === current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    if (this.custom && this.mouse.seen) this.lock(this.pick(document.elementFromPoint(this.mouse.x, this.mouse.y)));
+  }
+  setUpReveal() {
+    if (this.calm.matches || !('IntersectionObserver' in window)) return;
+    this.io = new IntersectionObserver((seen) => {
+      seen.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        this.io.unobserve(entry.target);
+        const cover = this.q('[data-cover]', entry.target);
+        cover.style.transform = 'scaleY(0)';
+        if (!this.calm.matches) cover.animate([{ transform: 'scaleY(1)' }, { transform: 'scaleY(0)' }], { duration: 900, easing: 'cubic-bezier(0.7, 0, 0.2, 1)' });
+      });
+    }, { threshold: 0.15 });
+    this.qa('[data-frame]').forEach((f) => {
+      this.q('[data-cover]', f).style.transform = 'scaleY(1)';
+      this.io.observe(f);
+    });
+  }
+
+  /* ---------- project details ---------- */
+  clicked(e) {
+    // Focus moves into and out of the details; show its ring only to keyboard users.
+    this.root.classList.toggle('by-mouse', e.detail > 0);
+    const todo = e.target.closest('[data-todo]');
+    if (todo) { e.preventDefault(); this.note(todo.dataset.todo); return; }
+    if (this.opened) {
+      if (e.target.closest('[data-close], [data-backdrop]')) this.close(); else this.play(e.target);
+      return;
+    }
+    const card = e.target.closest('[data-card]');
+    if (card) this.open(card);
+  }
+  keyed(e) {
+    this.root.classList.remove('by-mouse');
+    if (!this.opened) return;
+    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); this.close(); return; }
+    if (e.key !== 'Tab') return;
+    const stops = this.qa('a[href], button, input', this.opened.panel).filter((el) => el.offsetParent);
+    const first = stops[0], end = stops[stops.length - 1], now = document.activeElement;
+    if (e.shiftKey && (now === first || now === this.opened.panel)) { e.preventDefault(); end.focus(); }
+    else if (!e.shiftKey && now === end) { e.preventDefault(); first.focus(); }
+  }
+  fromCard(o) {
+    const c = o.card.getBoundingClientRect(), p = o.panel.getBoundingClientRect();
+    return `translate(${c.left - p.left}px, ${c.top - p.top}px) scale(${c.width / p.width}, ${c.height / p.height})`;
+  }
+  open(card) {
+    const wrap = this.q(`[data-detail="${card.dataset.card}"]`);
+    if (!wrap) return;
+    const o = { card, wrap, panel: this.q('[data-panel]', wrap), sheet: this.q('[data-sheet]', wrap), body: this.q('[data-body]', wrap), back: this.q('[data-backdrop]', wrap) };
+    this.opened = o;
+    wrap.style.display = 'grid';
+    o.body.scrollTop = 0;
+    this.startDemo(card.dataset.card, wrap);
+    // On the design canvas the whole page is one tall window: open beside the card there.
+    const vh = window.innerHeight, c = card.getBoundingClientRect();
+    o.panel.style.top = vh > 1600 ? `${c.top + c.height / 2 - vh / 2}px` : '0px';
+    this.qa('[data-behind]').forEach((b) => { b.inert = true; });
+    this.q('[data-close]', wrap).focus({ preventScroll: true });
+    if (!this.calm.matches) {
+      o.sheet.animate([{ transform: this.fromCard(o) }, { transform: 'none' }], { duration: 380, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' });
+      o.back.animate([{ opacity: 0 }, { opacity: 0.88 }], { duration: 240 });
+      o.body.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: 180, fill: 'backwards' });
+    }
+    this.scrolled();
+  }
+  close() {
+    const o = this.opened;
+    if (!o || o.closing) return;
+    o.closing = true;
+    cancelAnimationFrame(this.demoRaf);
+    this.qa('[data-behind]').forEach((b) => { b.inert = false; });
+    const done = () => {
+      o.wrap.style.display = 'none';
+      [o.sheet, o.back, o.body].forEach((el) => el.getAnimations().forEach((a) => a.cancel()));
+      this.opened = null;
+      this.q('button', o.card).focus({ preventScroll: true });
+      this.scrolled();
+    };
+    if (this.calm.matches) { done(); return; }
+    o.body.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 90, fill: 'forwards' });
+    o.back.animate([{ opacity: 0.88 }, { opacity: 0 }], { duration: 240, fill: 'forwards' });
+    o.sheet.animate([{ transform: 'none', opacity: 1 }, { transform: this.fromCard(o), opacity: 1, offset: 0.8 }, { transform: this.fromCard(o), opacity: 0 }], { duration: 280, easing: 'cubic-bezier(0.4, 0, 0.2, 1)', fill: 'forwards' }).onfinish = done;
+  }
+
+  /* ---------- things to try inside the details ---------- */
+  startDemo(key, wrap) {
+    this.demo = wrap;
+    if (key === 'zero-touch') this.gesture('palm');
+    if (key === 'flashcards') { this.card = { i: 0, got: new Set(), back: false }; this.showCard(); }
+    if (key === 'spes') this.flow('score');
+    if (key === 'scraper') this.query();
+  }
+  play(el) {
+    const g = el.closest('[data-gesture]'), act = el.closest('[data-act]');
+    if (g) this.gesture(g.dataset.gesture);
+    if (el.closest('[data-flip]')) { this.card.back = !this.card.back; this.turnCard(); }
+    if (el.closest('[data-got]')) { this.card.got.add(this.card.i); this.nextCard(); }
+    if (el.closest('[data-next]')) this.nextCard();
+    if (act) this.flow({ send: 'review', approve: 'done', return: 'returned', again: 'score' }[act.dataset.act], true);
+  }
+  typed(el) {
+    if (el.dataset.score) { if (this.step !== 'score' && this.step !== 'returned') this.flow('score'); this.score(); }
+    if (el.dataset.q) this.query();
+  }
+
+  // Zero-Touch: three poses from the training data, blended.
+  gesture(name) {
+    this.qa('[data-gesture]', this.demo).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.gesture === name)));
+    this.g = { name, t0: performance.now(), from: this.g ? this.g.now : HANDS.open, now: this.g ? this.g.now : HANDS.open };
+    this.q('[data-zones]', this.demo).setAttribute('opacity', name === 'scroll' ? 1 : 0);
+    cancelAnimationFrame(this.demoRaf);
+    this.drawHand();
+  }
+  drawHand() {
+    const g = this.g, calm = this.calm.matches, t = calm ? 9 : (performance.now() - g.t0) / 1000;
+    const wave = (a) => a * a * (3 - 2 * a), arrive = wave(Math.min(1, t / 0.35));
+    let to = g.name === 'fist' ? HANDS.fist : HANDS.open, dx = 0, dy = 0, hold = 0, text = 'Moving the cursor', tap = 0;
+    if (g.name === 'palm') { hold = Math.min(1, t / 3); text = hold < 1 ? 'Hold to switch on' : 'System on'; }
+    if (g.name === 'fist') { hold = Math.min(1, t / 3); text = hold < 1 ? 'Hold to switch off' : 'System off'; }
+    if (g.name === 'move' && !calm) { dx = Math.sin(t * 1.5) * 46; dy = Math.sin(t * 2.3) * 16; }
+    if (g.name === 'pinch') {
+      const c = calm ? 0.5 : (t % 1.8) / 1.8, k = wave(Math.max(0, Math.min(1, Math.min((c - 0.15) / 0.2, (0.8 - c) / 0.2))));
+      to = HANDS.open.map((p, i) => p.map((v, j) => v + (HANDS.pinch[i][j] - v) * k));
+      tap = Math.max(0, Math.min(1, (c - 0.35) / 0.3)); text = k > 0.95 ? 'Click' : 'Pinch to click';
+    }
+    if (g.name === 'scroll') { dy = -40 * arrive; hold = Math.min(1, t / 2); text = hold < 1 ? 'Hold above the line' : 'Scrolling up'; }
+    g.now = to.map((p, i) => p.map((v, j) => g.from[i][j] + (v - g.from[i][j]) * arrive));
+    const at = (n) => g.now[n], joints = this.qa('[data-joint]', this.demo), spot = [(at(4)[0] + at(8)[0]) / 2 + dx, (at(4)[1] + at(8)[1]) / 2 + dy];
+    joints.forEach((c, i) => { c.setAttribute('cx', at(i)[0]); c.setAttribute('cy', at(i)[1]); });
+    this.qa('[data-bone]', this.demo).forEach((l, i) => { const [a, b] = BONES[i]; l.setAttribute('x1', at(a)[0]); l.setAttribute('y1', at(a)[1]); l.setAttribute('x2', at(b)[0]); l.setAttribute('y2', at(b)[1]); });
+    this.q('[data-pose]', this.demo).setAttribute('transform', `translate(${dx} ${dy})`);
+    const dot = this.q('[data-spot]', this.demo), ring = this.q('[data-click]', this.demo);
+    dot.setAttribute('transform', `translate(${spot})`); dot.setAttribute('opacity', g.name === 'fist' || (g.name === 'palm' && hold < 1) ? 0 : 1);
+    ring.setAttribute('transform', `translate(${spot}) scale(${0.4 + tap})`); ring.setAttribute('opacity', tap > 0 && tap < 1 ? 1 - tap : 0);
+    this.q('[data-hold]', this.demo).style.transform = `scaleX(${hold})`;
+    const state = this.q('[data-state]', this.demo);
+    if (state.textContent !== text) state.textContent = text;
+    if (!calm) this.demoRaf = requestAnimationFrame(() => this.drawHand());
+  }
+
+  // Flashcards
+  showCard() {
+    const c = this.card, [w, read, thai, eng] = WORDS[c.i], d = this.demo;
+    this.q('[data-word]', d).textContent = w; this.q('[data-read]', d).textContent = read; this.q('[data-thai]', d).textContent = thai; this.q('[data-eng]', d).textContent = eng;
+    this.q('[data-count]', d).textContent = `Card ${c.i + 1} of ${WORDS.length}. Remembered: ${c.got.size}`;
+    this.q('[data-bar]', d).style.transform = `scaleX(${c.got.size / WORDS.length})`;
+    c.back = false; this.turnCard(true);
+  }
+  turnCard(now) {
+    const el = this.q('[data-turn]', this.demo), to = this.card.back ? 'rotateY(180deg)' : 'rotateY(0deg)', from = el.style.transform || 'rotateY(0deg)';
+    el.style.transform = to;
+    const [, read, thai, eng] = WORDS[this.card.i];
+    this.q('[data-flip]', this.demo).setAttribute('aria-label', this.card.back ? `${read}, ${thai}, ${eng}. Flip back` : `${WORDS[this.card.i][0]}. Flip the card`);
+    if (!now && !this.calm.matches) el.animate([{ transform: from }, { transform: to }], { duration: 420, easing: 'cubic-bezier(0.3, 0.7, 0.2, 1)' });
+  }
+  nextCard() { this.card.i = (this.card.i + 1) % WORDS.length; this.showCard(); }
+
+  // SPES: two scores are averaged, graded, then approved or returned.
+  score() {
+    const v = {};
+    this.qa('[data-score]', this.demo).forEach((i) => { v[i.dataset.score] = Number(i.value); this.q(`[data-out="${i.dataset.score}"]`, this.demo).textContent = i.value; });
+    const avg = (v.a + v.b) / 2;
+    this.q('[data-avg]', this.demo).textContent = avg.toFixed(1);
+    this.q('[data-grade]', this.demo).textContent = avg >= 90 ? 'A' : avg >= 80 ? 'B' : avg >= 70 ? 'C' : avg >= 60 ? 'D' : 'F';
+  }
+  flow(step, move) {
+    this.step = step;
+    const reach = { score: 2, returned: 2, review: 3, done: 4 }[step];
+    this.qa('[data-step]', this.demo).forEach((li, i) => { if (i < reach) li.setAttribute('data-on', ''); else li.removeAttribute('data-on'); });
+    this.q('[data-flow]', this.demo).textContent = { score: 'Waiting for both scores', returned: 'Returned. Both people can score again', review: 'Pending review by the supervisor', done: 'Approved and completed' }[step];
+    const show = { send: step === 'score' || step === 'returned', approve: step === 'review', return: step === 'review', again: step === 'done' };
+    this.qa('[data-act]', this.demo).forEach((b) => { b.style.display = show[b.dataset.act] ? '' : 'none'; });
+    this.score();
+    if (move) this.qa('[data-act]', this.demo).find((b) => show[b.dataset.act]).focus({ preventScroll: true });
+  }
+
+  // ScaperX: the query rules from the app itself.
+  query() {
+    const v = {}, out = [];
+    this.qa('[data-q]', this.demo).forEach((i) => { v[i.dataset.q] = i.value.trim(); });
+    if (v.words) out.push(v.words);
+    if (v.exact) out.push(`"${v.exact}"`);
+    v.minus.split(',').map((t) => t.trim()).filter(Boolean).forEach((t) => out.push('-' + t));
+    if (v.type) out.push('filetype:' + v.type);
+    if (v.site) out.push('site:' + v.site);
+    this.q('[data-query]', this.demo).textContent = out.join(' ') || 'Type something to build a query';
+  }
+  note(text) {
+    const n = this.q('[data-note]');
+    n.textContent = text;
+    n.style.opacity = 1;
+    clearTimeout(this.noteTimer);
+    this.noteTimer = setTimeout(() => { n.style.opacity = 0; }, 4000);
+  }
+}
+
+new Portfolio().start(document.getElementById('page'));
+</script>
+</body>
+</html>
