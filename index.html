@@ -56,6 +56,9 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 .has-face #contact{padding-bottom:408px !important}
 }
 @media (prefers-reduced-motion:reduce){.look,.look b,.steps li,[data-header]{transition:none}}
+.proof{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:20px clamp(28px,4vw,56px);align-items:center;margin:48px 0 0}
+@media (max-width:760px){.proof{grid-template-columns:minmax(0,1fr)}[data-chart]{font-size:17px !important}}
+.award{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:4px 64px}
 .reach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;width:100%;max-width:560px;margin:20px 0 0}
 @media (max-width:480px){.reach{gap:16px 20px}}
 @media (max-width:359px){.reach{grid-template-columns:minmax(0,1fr)}}
@@ -160,7 +163,7 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 <article class="card" data-card="spes" data-type="web app" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px 64px">
 <div>
 <h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em">Berli Jucker (BJC)</h3>
-<p style="margin: 8px 0 0; color: #B9ACC6">Data Engineer Intern, Jun to Aug 2026</p>
+<p style="margin: 8px 0 0; color: #B9ACC6">Data Engineer Intern, Jun to Jul 2026</p>
 </div>
 <div>
 <div data-frame style="position: relative; overflow: hidden; aspect-ratio: 1982 / 958; background: #281C34">
@@ -191,6 +194,31 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 <button type="button" aria-label="Details: ScaperX at Royal Thai Police" aria-haspopup="dialog" style="margin: 8px 0 0; padding: 0; min-height: 44px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer"><span class="more">Details</span></button>
 </div>
 </article>
+</div>
+</section>
+
+<section id="competitions" style="padding: 176px 0 0">
+<h2 style="margin: 0 0 56px; font-size: clamp(40px, 5.6vw, 80px); font-weight: 700; line-height: 1; letter-spacing: -0.03em">Competitions</h2>
+<div style="display: flex; flex-direction: column; gap: 64px">
+<article class="card award" data-card="aihack" data-type="machine learning">
+<div>
+<h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em">aihack Thailand</h3>
+<p style="margin: 8px 0 0; color: #B9ACC6">Credit scoring, team of five, 2026</p>
+</div>
+<div>
+<p style="margin: 0; font-size: 21px; line-height: 1.55">36th of 300 on the leaderboard, final results pending. I worked on data cleaning, feature engineering and model tuning.</p>
+<p style="margin: 8px 0 0; color: #B9ACC6">Python, scikit-learn, LightGBM</p>
+<button type="button" aria-label="Details: aihack Thailand" aria-haspopup="dialog" style="margin: 8px 0 0; padding: 0; min-height: 44px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer"><span class="more">Details</span></button>
+</div>
+</article>
+<div class="award">
+<div><h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em">PIM Robotics Playground</h3><p style="margin: 8px 0 0; color: #B9ACC6">Robotics, 2023</p></div>
+<p style="margin: 0; font-size: 21px; line-height: 1.55">1st place, national champion.</p>
+</div>
+<div class="award">
+<div><h3 style="margin: 0; font-size: clamp(26px, 2.6vw, 36px); font-weight: 600; line-height: 1.15; letter-spacing: -0.015em">World Robot Olympiad</h3><p style="margin: 8px 0 0; color: #B9ACC6">Robotics, 2022</p></div>
+<p style="margin: 0; font-size: 21px; line-height: 1.55">1st runner-up, regional round.</p>
+</div>
 </div>
 </section>
 
@@ -416,6 +444,10 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 </ul></div>
 <div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Result</h3><p style="margin: 0">Handed a working system to the development team for rollout, with a user manual and a technical specification.</p><a href="https://github.com/Naratip-Prasert/supplier-eval-app" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">Code on GitHub</a></div>
 </div>
+<div class="proof">
+<img loading="lazy" src="images/certificate.jpg" width="1492" height="1043" alt="Certificate of Internship from Berli Jucker Public Company Limited, presented to Naratip Prasert, 4 June to 31 July 2026. The signatures are blurred." style="display: block; width: 100%; height: auto">
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Certificate of Internship</h3><p style="margin: 0; color: #C6BAD2">Berli Jucker Public Company Limited, 4 June to 31 July 2026</p><a href="images/certificate.jpg" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">View full size</a></div>
+</div>
 <p style="margin: 40px 0 0; color: #C6BAD2">Built with Next.js, Express, TypeScript and PostgreSQL</p>
 </div>
 </div>
@@ -476,6 +508,56 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 
 <p data-note role="status" style="position: fixed; left: 50%; bottom: 24px; z-index: 60; box-sizing: border-box; width: max-content; max-width: calc(100% - 32px); margin: 0; padding: 12px 20px; background: #EFE8F5; color: #1D1426; font-size: 16px; transform: translateX(-50%); opacity: 0; pointer-events: none"></p>
 
+<div data-detail="aihack" style="display: none; position: fixed; inset: 0; z-index: 50; place-items: center">
+<div data-backdrop style="position: absolute; inset: 0; background: #1D1426; opacity: 0.88"></div>
+<div data-panel role="dialog" aria-modal="true" aria-labelledby="d-aihack" tabindex="-1" style="position: relative; width: min(1120px, calc(100% - 32px)); outline: none">
+<div data-sheet aria-hidden="true" style="position: absolute; inset: 0; background: #2D2039; transform-origin: 0 0"></div>
+<div data-body style="position: relative; box-sizing: border-box; max-height: calc(100vh - 32px); overflow: auto; overscroll-behavior: contain">
+<div class="d-head" style="position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #2D2039">
+<h2 id="d-aihack" style="margin: 0; font-size: clamp(28px, 4vw, 52px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em">aihack Thailand</h2>
+<button type="button" data-close style="flex: none; min-height: 44px; padding: 0 8px; border: 0; background: none; color: #FFB02E; font: inherit; font-weight: 600; cursor: pointer">Close</button>
+</div>
+<div class="d-body">
+<p style="margin: 0; color: #C6BAD2">Credit scoring competition on ProbSpace, 2026, team of five</p>
+<p style="margin: 14px 0 0; max-width: 760px; font-size: clamp(20px, 2vw, 25px); line-height: 1.45">Rank loan applicants by credit risk, using only what they wrote on the application form.</p>
+<div class="demo" data-demo="aihack" role="group" aria-label="Score history">
+<div>
+<div style="display: flex; flex-wrap: wrap; gap: 2px 24px; margin: 0 0 14px; font-size: 16px; color: #C6BAD2"><span style="display: inline-flex; align-items: center; gap: 10px"><svg width="28" height="10" aria-hidden="true" style="flex: none"><line x1="0" x2="28" y1="5" y2="5" stroke="#A898BA" stroke-width="2" stroke-dasharray="5 5"></line></svg>My own validation</span><span style="display: inline-flex; align-items: center; gap: 10px"><svg width="28" height="10" aria-hidden="true" style="flex: none"><line x1="0" x2="28" y1="5" y2="5" stroke="#EFE8F5" stroke-width="2"></line></svg>Public leaderboard</span></div>
+<svg data-chart viewBox="-14 0 424 304" role="img" aria-label="Line chart of two scores over five versions. 1, First model: 0.6535 in my own validation, 0.6489 on the public leaderboard. 2, New features: 0.6569 in my own validation, 0.6519 on the public leaderboard. 3, First autoencoder: 0.6574 in my own validation, 0.6523 on the public leaderboard. 4, Bigger autoencoder: 0.6589 in my own validation, 0.6536 on the public leaderboard. 5, Final blend: 0.6593 in my own validation, 0.6543 on the public leaderboard." style="display: block; width: 100%; height: auto; font-size: 14px; fill: #B9ACC6">
+<line x1="44" x2="400" y1="220.4" y2="220.4" stroke="#3A2C48" stroke-width="1"></line><text x="36" y="225.4" text-anchor="end">0.650</text><line x1="44" x2="400" y1="131.1" y2="131.1" stroke="#3A2C48" stroke-width="1"></line><text x="36" y="136.1" text-anchor="end">0.655</text><line x1="44" x2="400" y1="41.9" y2="41.9" stroke="#3A2C48" stroke-width="1"></line><text x="36" y="46.9" text-anchor="end">0.660</text><text x="58" y="298" text-anchor="middle">1</text><text x="140" y="298" text-anchor="middle">2</text><text x="222" y="298" text-anchor="middle">3</text><text x="304" y="298" text-anchor="middle">4</text><text x="386" y="298" text-anchor="middle">5</text>
+<line data-run-line x1="0" x2="0" y1="14" y2="278" stroke="#8D7DA0" stroke-width="1"></line>
+<polyline points="58.0,157.9 140.0,97.9 222.0,87.9 304.0,61.5 386.0,53.8" fill="none" stroke="#A898BA" stroke-width="2" stroke-dasharray="5 5"></polyline>
+<polyline points="58.0,240.1 140.0,186.9 222.0,179.0 304.0,156.9 386.0,143.5" fill="none" stroke="#EFE8F5" stroke-width="2"></polyline>
+<circle data-run-dot="0" cx="58" cy="157.9" r="5" fill="#A898BA" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="1" cx="140" cy="97.9" r="5" fill="#A898BA" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="2" cx="222" cy="87.9" r="5" fill="#A898BA" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="3" cx="304" cy="61.5" r="5" fill="#A898BA" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="4" cx="386" cy="53.8" r="5" fill="#A898BA" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="0" cx="58" cy="240.1" r="5" fill="#EFE8F5" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="1" cx="140" cy="186.9" r="5" fill="#EFE8F5" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="2" cx="222" cy="179.0" r="5" fill="#EFE8F5" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="3" cx="304" cy="156.9" r="5" fill="#EFE8F5" stroke="#1D1426" stroke-width="2"></circle><circle data-run-dot="4" cx="386" cy="143.5" r="5" fill="#EFE8F5" stroke="#1D1426" stroke-width="2"></circle>
+</svg>
+<p data-run-text role="status" style="margin: 14px 0 0; font-size: 21px; font-weight: 600; line-height: 1.35">Validation 0.6593, leaderboard 0.6543</p>
+<p style="margin: 4px 0 0; font-size: 16px; line-height: 1.45; color: #C6BAD2">ROC AUC: 0.5 is guessing, 1 is perfect. The axis starts at 0.647.</p>
+</div>
+<div>
+<h3 style="margin: 0 0 6px; font-size: 24px; font-weight: 600; line-height: 1.2">How my score moved</h3>
+<p style="margin: 0 0 12px; color: #C6BAD2">Pick a version to see what I added.</p>
+<button type="button" class="pick" data-run="0" aria-pressed="false"><b>1. First model</b><span>LightGBM on the raw data</span></button>
+<button type="button" class="pick" data-run="1" aria-pressed="false"><b>2. New features</b><span>Compares people of the same age, blends several models</span></button>
+<button type="button" class="pick" data-run="2" aria-pressed="false"><b>3. First autoencoder</b><span>Learns what a normal application looks like</span></button>
+<button type="button" class="pick" data-run="3" aria-pressed="false"><b>4. Bigger autoencoder</b><span>Larger network, trained for longer</span></button>
+<button type="button" class="pick" data-run="4" aria-pressed="true"><b>5. Final blend</b><span>Three autoencoders, retrained on all the data</span></button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 36px 48px">
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Problem</h3><p style="margin: 0">The application form is the only input. My first model scored 0.649 on the public leaderboard.</p></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">What I did</h3><ul style="margin: 0; padding: 0 0 0 20px">
+<li style="margin: 0 0 10px">Built 87 features, including 13 that compare each applicant with people of the same age.</li>
+<li style="margin: 0 0 10px">Wrote a denoising autoencoder with scikit-learn and gave what it learned to LightGBM. This was the biggest gain.</li>
+<li style="margin: 0 0 10px">Blended four LightGBM models by rank, and dropped the ideas that validation did not support.</li>
+</ul></div>
+<div><h3 style="margin: 0 0 10px; font-size: 24px; font-weight: 600; line-height: 1.2">Result</h3><p style="margin: 0">My final blend reached 0.6543 on the public leaderboard. The team stood 36th of 300, final results pending.</p><a href="https://claude.ai/artifact/CYRjXSbJ1BjBaR4pMLzNeN" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">Technical notes, in Thai</a></div>
+</div>
+<p style="margin: 40px 0 0; color: #C6BAD2">Built with Python, scikit-learn and LightGBM. The team also used XGBoost and CatBoost.</p>
+</div>
+</div>
+</div>
+</div>
+
 <div data-cursor aria-hidden="true" style="display: none; position: fixed; inset: 0; z-index: 90; overflow: hidden; pointer-events: none">
 <div data-ring style="position: absolute; left: -36px; top: -36px; width: 72px; height: 72px; box-sizing: border-box; border: 1.5px solid #FFB02E; border-radius: 50%; opacity: 0"></div>
 <div data-corner style="position: absolute; left: 0; top: 0; width: 0; height: 0"><div style="position: absolute; left: 0; top: 0; width: 32px; height: 2px; background: #FFB02E; transform-origin: 0 0"></div><div style="position: absolute; left: 0; top: 0; width: 2px; height: 32px; background: #FFB02E; transform-origin: 0 0"></div></div>
@@ -491,6 +573,7 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 const HANDS = {"open":[[0.0,0.0],[-19.8,-14.4],[-35.9,-34.7],[-48.3,-49.1],[-59.4,-58.5],[-13.6,-61.3],[-18.6,-85.9],[-21.5,-101.3],[-23.3,-114.5],[0.0,-62.0],[0.2,-88.8],[0.9,-105.8],[1.6,-120.2],[12.6,-57.5],[16.1,-82.5],[18.2,-98.4],[19.4,-112.6],[24.4,-48.6],[32.4,-65.1],[37.2,-77.0],[40.7,-88.4]],"fist":[[-0.0,0.0],[-18.3,-16.6],[-36.0,-38.8],[-41.0,-57.7],[-28.1,-62.2],[-14.9,-64.1],[-21.1,-69.0],[-22.9,-50.8],[-19.4,-48.7],[-0.0,-62.0],[-6.8,-62.9],[-10.9,-41.8],[-7.5,-43.0],[13.7,-55.5],[7.7,-56.1],[2.1,-36.8],[4.2,-36.2],[27.5,-47.6],[22.4,-48.7],[16.4,-35.4],[16.2,-33.0]],"pinch":[[0.0,0.0],[-15.4,-17.2],[-26.4,-39.8],[-36.5,-54.2],[-47.1,-64.9],[-10.1,-58.2],[-23.9,-70.4],[-35.9,-70.4],[-45.6,-67.6],[0.0,-62.0],[-5.4,-86.2],[-14.4,-100.4],[-23.5,-111.0],[11.1,-58.7],[12.9,-84.0],[9.0,-100.1],[4.0,-114.3],[21.3,-49.4],[29.6,-67.1],[32.3,-80.4],[32.2,-93.3]]};
 const BONES = [[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
 const WORDS = [["科学","かがく","วิทยาศาสตร์","science"],["理科","りか","วิทยาศาสตร์","science, as a school subject"],["理学","りがく","วิทยาศาสตร์","science, as a field of study"],["物理","ぶつり","ฟิสิกส์","physics"],["化学","かがく","เคมี","chemistry"],["生物","せいぶつ","ชีววิทยา","biology"],["地学","ちがく","ธรณีวิทยา","earth science"],["天文学","てんもんがく","ดาราศาสตร์","astronomy"]];
+const RUNS = [['0.6535', '0.6489', 58], ['0.6569', '0.6519', 140], ['0.6574', '0.6523', 222], ['0.6589', '0.6536', 304], ['0.6593', '0.6543', 386]];
 class Portfolio {
   start(root) {
     this.root = root;
@@ -512,6 +595,8 @@ class Portfolio {
     this.on(this.fine, 'change', () => this.modeChanged());
     this.on(window, 'pointermove', (e) => this.moved(e), { passive: true });
     this.on(window, 'pointerdown', (e) => this.pressed(e), { passive: true });
+    this.on(window, 'pointermove', (e) => { if (this.opened) this.overChart(e); }, { passive: true });
+    this.on(window, 'pointerdown', (e) => { if (this.opened) this.overChart(e); }, { passive: true });
     this.on(document.documentElement, 'pointerleave', () => this.left());
     this.on(window, 'scroll', () => this.scrolled(), { passive: true, capture: true });
     this.on(window, 'resize', () => this.scrolled());
@@ -803,10 +888,13 @@ class Portfolio {
     if (key === 'flashcards') { this.card = { i: 0, got: new Set(), back: false }; this.showCard(); }
     if (key === 'spes') this.flow('score');
     if (key === 'scraper') this.query();
+    if (key === 'aihack') this.run(4);
   }
   play(el) {
     const g = el.closest('[data-gesture]'), act = el.closest('[data-act]');
     if (g) this.gesture(g.dataset.gesture);
+    const run = el.closest('[data-run]');
+    if (run) this.run(Number(run.dataset.run)); else if (el.closest('[data-chart]') && this.nearRun !== undefined) this.run(this.nearRun);
     if (el.closest('[data-flip]')) { this.card.back = !this.card.back; this.turnCard(); }
     if (el.closest('[data-got]')) { this.card.got.add(this.card.i); this.nextCard(); }
     if (el.closest('[data-next]')) this.nextCard();
@@ -889,6 +977,21 @@ class Portfolio {
   }
 
   // ScaperX: the query rules from the app itself.
+  // aihack: five versions, two scores each.
+  run(i) {
+    this.qa('[data-run]', this.demo).forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.run) === i)));
+    this.qa('[data-run-dot]', this.demo).forEach((c) => c.setAttribute('r', Number(c.dataset.runDot) === i ? 8 : 5));
+    this.q('[data-run-line]', this.demo).setAttribute('transform', `translate(${RUNS[i][2]} 0)`);
+    this.q('[data-run-text]', this.demo).textContent = `Validation ${RUNS[i][0]}, leaderboard ${RUNS[i][1]}`;
+  }
+  // Pointing at the chart picks the nearest version.
+  overChart(e) {
+    const svg = e.target.closest && e.target.closest('[data-chart]');
+    if (!svg) { this.nearRun = undefined; return; }
+    const r = svg.getBoundingClientRect(), x = ((e.clientX - r.left) / r.width) * 424 - 14;
+    const i = Math.max(0, Math.min(4, Math.round((x - 58) / 82)));
+    if (i !== this.nearRun) { this.nearRun = i; this.run(i); }
+  }
   query() {
     const v = {}, out = [];
     this.qa('[data-q]', this.demo).forEach((i) => { v[i.dataset.q] = i.value.trim(); });

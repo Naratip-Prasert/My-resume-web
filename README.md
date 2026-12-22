@@ -12,7 +12,7 @@ The face in the opening scene is 45,000 dots (18,000 on phones) made from a phot
 | `assets/hero.js` | The 3D scene, bundled with three.js 0.170 (MIT) |
 | `assets/face-points.bin` | The dots: position, direction and brightness |
 | `assets/face-points.js` | The same dots, used only when `index.html` is opened by double-click |
-| `images/` | Project screenshots |
+| `images/` | Project screenshots and the internship certificate |
 | `resume.pdf` | The file behind "Download resume" |
 
 ## Run it
