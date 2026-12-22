@@ -53,9 +53,12 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 .hero .looks{grid-area:looks;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
 .look,.look:nth-child(even),.look:nth-child(n+3){grid-area:auto !important;justify-self:start;align-self:start;text-align:left}
 .who{max-width:560px}.cta{justify-content:flex-start}
-.has-face #contact{padding-bottom:380px !important}
+.has-face #contact{padding-bottom:408px !important}
 }
 @media (prefers-reduced-motion:reduce){.look,.look b,.steps li,[data-header]{transition:none}}
+.reach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;width:100%;max-width:560px;margin:20px 0 0}
+@media (max-width:480px){.reach{gap:16px 20px}}
+@media (max-width:359px){.reach{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:480px){.cta a{padding:0 20px !important}}
 @media (max-width:640px){.nav .home{display:none !important}.nav{justify-content:center !important}}
 </style>
@@ -102,7 +105,7 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 </a>
 <a class="look" data-look="contact" href="#contact" style="grid-area: contact">
 <b style="display: block; font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: clamp(26px, 2.4vw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -0.02em">Contact</b>
-<span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.45; color: #B9ACC6">Email, GitHub, LinkedIn</span>
+<span style="display: block; margin-top: 6px; font-size: 16px; line-height: 1.45; color: #B9ACC6">Email, phone, Line</span>
 </a>
 </nav>
 <div class="cta" style="display: flex; flex-wrap: wrap; gap: 14px">
@@ -217,10 +220,12 @@ input:focus-visible{outline:3px solid #EFE8F5;outline-offset:2px}.field::placeho
 <h2 style="margin: 0 0 56px; font-size: clamp(40px, 5.6vw, 80px); font-weight: 700; line-height: 1; letter-spacing: -0.03em">Contact</h2>
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
 <a href="mailto:naratip.pras@gmail.com" style="font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: clamp(28px, 4.4vw, 60px); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; text-decoration-thickness: 2px; text-underline-offset: 0.16em; overflow-wrap: anywhere">naratip.pras@gmail.com</a>
-<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; font-size: 21px">
-<a href="https://github.com/Naratip-Prasert" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">GitHub</a>
-<a href="https://www.linkedin.com/in/naratip-prasert-b85939427/" style="display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px">LinkedIn</a>
-</div>
+<dl class="reach">
+<div><dt style="font-size: 17px; line-height: 1.4; color: #B9ACC6">GitHub</dt><dd style="margin: 0"><a href="https://github.com/Naratip-Prasert" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 21px; text-underline-offset: 6px">Naratip-Prasert</a></dd></div>
+<div><dt style="font-size: 17px; line-height: 1.4; color: #B9ACC6">LinkedIn</dt><dd style="margin: 0"><a href="https://www.linkedin.com/in/naratip-prasert-b85939427/" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 21px; text-underline-offset: 6px">Naratip Prasert</a></dd></div>
+<div><dt style="font-size: 17px; line-height: 1.4; color: #B9ACC6">Phone</dt><dd style="margin: 0"><a href="tel:+66645169119" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 21px; text-underline-offset: 6px">064 516 9119</a></dd></div>
+<div><dt style="font-size: 17px; line-height: 1.4; color: #B9ACC6">Line</dt><dd style="margin: 0"><a href="https://line.me/ti/p/~nrt_ps" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 21px; text-underline-offset: 6px">nrt_ps</a></dd></div>
+</dl>
 </div>
 </section>
 </main>
